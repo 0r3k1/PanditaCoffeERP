@@ -1,0 +1,23 @@
+# ==========================================
+# .gitignore para proyecto C# (.NET 10.0)
+# ==========================================
+
+# Directorios de compilación (Ignora todo el contenido de bin y obj)
+[Bb]in/
+[Oo]bj/
+
+# Archivos de volcado o temporales locales
+arbol.txt
+
+# ==========================================
+# Reglas generales estándar para .NET (Opcional pero recomendado)
+# ==========================================
+# Ocultar archivos de usuario de Visual Studio o Rider
+*.user
+*.suo
+*.ide
+*.vscode/
+.vs/
+
+# Ocultar archivos de variables de entorno
+*.env
